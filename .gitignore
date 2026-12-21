@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+railpulse.db
+.venv/
+venv/
